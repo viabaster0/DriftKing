@@ -1,0 +1,16 @@
+JAK ZROBIC APK (Drift King) - Android Studio
+============================================
+1. Zainstaluj Android Studio (darmowe): https://developer.android.com/studio
+   (potrzebny internet tylko za pierwszym razem - program sam pobierze SDK i Gradle).
+2. Rozpakuj DriftKing-Android.zip.
+3. Android Studio -> File -> Open -> wybierz folder DriftKing-Android -> OK.
+4. Poczekaj az na dole skonczy sie "Gradle sync" (kilka minut za pierwszym razem).
+   Jesli zapyta o zainstalowanie SDK/Platform 34 - kliknij Install / Accept.
+5. Menu: Build -> Build Bundle(s) / APK(s) -> Build APK(s).
+6. Kliknij "locate" w okienku na dole. Plik to: app/build/outputs/apk/debug/app-debug.apk
+7. Przerzuc app-debug.apk na telefon (kabel USB, Google Drive, Telegram...).
+8. Na telefonie otworz plik i zezwol na instalacje z nieznanych zrodel. Gotowe.
+   Gra dziala offline, w poziomie, pelny ekran.
+
+Aktualizacja gry: podmien plik app/src/main/assets/index.html nowym DriftKing-offline.html
+(pod nazwa index.html) i zrob Build APK jeszcze raz.

@@ -1,0 +1,23 @@
+APK BEZ INSTALOWANIA NICZEGO (GitHub Actions)
+=============================================
+1. Zaloz darmowe konto: https://github.com/signup
+2. Zalogowany kliknij "+" (prawy gorny rog) -> New repository.
+   Nazwa: DriftKing. Zostaw Public (darmowe buildy bez limitu) -> Create repository.
+3. Na stronie nowego repozytorium kliknij link "uploading an existing file".
+4. Rozpakuj DriftKing-Android.zip na komputerze. Wejdz do srodka folderu DriftKing-Android
+   i zaznacz WSZYSTKO co tam jest (foldery app, gradle, .github oraz pliki). Przeciagnij to
+   do okna przegladarki. (Folder .github MUSI sie wgrac - jesli go nie widzisz, wlacz
+   "pokaz ukryte pliki" w eksploratorze.)
+5. Poczekaj az sie wgra, na dole kliknij zielone "Commit changes".
+6. Wejdz w zakladke "Actions" (u gory). Zobaczysz "Build APK" - zolte kolko = buduje sie
+   (ok. 3-6 minut). Zielony ptaszek = gotowe. Jesli Actions sa wylaczone, kliknij
+   "I understand my workflows, go ahead and enable them".
+7. Kliknij w ten przebieg ("Build APK"), zjedz na dol do "Artifacts" i pobierz
+   DriftKing-apk (zip). Rozpakuj - w srodku jest app-debug.apk.
+8. Przerzuc app-debug.apk na telefon, otworz, zezwol na instalacje z nieznanych zrodel.
+
+Jesli przebieg jest czerwony: kliknij go, otworz krok "Build debug APK" i wklej mi
+ostatnie ~30 linii bledu - poprawie.
+
+Gdyby folder .github sie nie wgral: w repozytorium kliknij Add file -> Create new file,
+w polu nazwy wpisz  .github/workflows/build.yml  i wklej tresc z pliku build.yml.
